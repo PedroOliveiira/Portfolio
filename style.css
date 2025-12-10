@@ -1,0 +1,137 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400&display=swap');
+
+body {
+    margin: 0;
+    background: #5A523D; 
+    font-family: 'Inter', sans-serif;
+    color: white;
+}
+
+
+.topo {
+    padding: 20px 50px;
+}
+
+.menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: white;
+    font-weight: 300;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    opacity: 0.6;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.6rem;
+}
+
+
+.hero-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 60px;
+    gap: 60px;
+}
+
+
+.foto-container {
+    width: 350px;
+    height: 500px;
+    border-radius: 50px 50px 0 0;
+    overflow: hidden;
+}
+
+.foto-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+.info-container {
+    max-width: 450px;
+}
+
+.contato p {
+    margin: 2px 0;
+    opacity: 0.8;
+    font-size: 0.9rem;
+}
+
+.nome {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.2rem;
+    line-height: 3.2rem;
+    margin-top: 30px;
+}
+
+.titulo {
+    font-style: italic;
+    opacity: 0.85;
+    margin-top: 10px;
+}
+
+.linha {
+    margin-top: 20px;
+    width: 280px;
+    height: 2px;
+    background: white;
+    opacity: 0.6;
+}
+
+.sobre {
+    margin-top: 25px;
+}
+
+.sobre h3 {
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 8px;
+}
+
+
+.rodape {
+    text-align: center;
+    padding: 20px;
+    background: #494233;
+    margin-top: 50px;
+    font-size: 0.9rem;
+}
+
+.botao-frase {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 8px;
+    color: #5A523D;
+    transition: 0.3s;
+}
+
+.botao-frase:hover {
+    opacity: 0.7;
+}
+
+.frase-js {
+    margin-top: 10px;
+    font-style: italic;
+    opacity: 0.9;
+}
+
